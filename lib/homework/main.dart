@@ -10,25 +10,37 @@ void main() {
       home: Scaffold(
         backgroundColor: Colors.deepPurpleAccent,
         body: Center(
-          child: Padding (
+          child: Padding(
             padding: EdgeInsets.all(50),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Column(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                minHeight: 300,
+                minWidth: 300,
+              ),
+              child: IntrinsicHeight(
+                child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
-                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    FIO(),
-                    SizedBox(height: 10,),
-                    GroupInfo(),
-                  ]
+                    Expanded(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          FIO(),
+                          SizedBox(height: 10),
+                          GroupInfo(),
+                        ],
+                      ),
+                    ),
+                    SizedBox(width: 10),
+                    Expanded(child: Language()),
+                  ],
                 ),
-              ],
+              ),
             ),
-          )
-        )
+          ),
+        ),
       ),
-    )
+    ),
   );
 }
