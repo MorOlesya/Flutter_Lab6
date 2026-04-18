@@ -12,7 +12,7 @@ void main() {
         body: Center(
           child: Padding(
             padding: EdgeInsets.all(50),
-            child: SizedBox(
+            child: SizedBox( 
               height: 600,
               width: 900,
               child: IntrinsicHeight(
