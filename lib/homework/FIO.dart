@@ -21,7 +21,7 @@ class _FIO extends State<FIO>{
               BoxShadow(
               color: Colors.deepPurple,
               offset: Offset(2, 2),
-              blurRadius: 10,
+              blurRadius: 15,
               spreadRadius: 5,
             ),
           ],

@@ -19,7 +19,7 @@ class _GroupInfo extends State<GroupInfo>{
             BoxShadow(
             color: Colors.deepPurple,
             offset: Offset(2, 2),
-            blurRadius: 10,
+            blurRadius: 15,
             spreadRadius: 5,
           ),
         ],

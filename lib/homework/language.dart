@@ -19,7 +19,7 @@ class _Language extends State<Language>{
             BoxShadow(
             color: Colors.deepPurple,
             offset: Offset(2, 2),
-            blurRadius: 10,
+            blurRadius: 15,
             spreadRadius: 5,
           ),
         ],
