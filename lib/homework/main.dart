@@ -15,7 +15,15 @@ void main() {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                FIO(),
+                Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    FIO(),
+                    SizedBox(height: 10,),
+                    GroupInfo(),
+                  ]
+                ),
               ],
             ),
           )
