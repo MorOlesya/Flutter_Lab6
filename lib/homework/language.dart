@@ -9,7 +9,7 @@ class Language extends StatefulWidget {
 
 class _Language extends State<Language>{
   var favLanguage = 'С#';
-  var otherLanguage = 'Kotlin, dart, JavaScript';
+  var otherLanguage = 'Kotlin, dart, JavaScript, HTML, Python';
 
   @override
   Widget build(BuildContext context) {
