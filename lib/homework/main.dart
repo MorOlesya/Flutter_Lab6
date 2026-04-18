@@ -12,23 +12,19 @@ void main() {
         body: Center(
           child: Padding(
             padding: EdgeInsets.all(50),
-            child: ConstrainedBox(
-              constraints: BoxConstraints(
-                minHeight: 300,
-                minWidth: 300,
-              ),
+            child: SizedBox(
+              height: 600,
+              width: 900,
               child: IntrinsicHeight(
                 child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Expanded(
                       child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          FIO(),
+                          Expanded(child: FIO()),
                           SizedBox(height: 10),
-                          GroupInfo(),
+                          Expanded(child: GroupInfo()),
                         ],
                       ),
                     ),

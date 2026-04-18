@@ -8,7 +8,7 @@ class GroupInfo extends StatefulWidget {
 }
 
 class _GroupInfo extends State<GroupInfo>{
-  var group = 'ИСП-322';
+  var group = 'ИСП-231';
   var specialization = 'Информационные системы и программирование';
 
   @override
@@ -33,7 +33,6 @@ class _GroupInfo extends State<GroupInfo>{
         padding: EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text.rich(
               TextSpan(
@@ -41,7 +40,7 @@ class _GroupInfo extends State<GroupInfo>{
                   TextSpan(
                     text: 'Группа: ',
                     style: TextStyle(
-                      fontSize: 20,
+                      fontSize: 23,
                       fontWeight: FontWeight.bold
                     ),
                   ),
@@ -55,13 +54,14 @@ class _GroupInfo extends State<GroupInfo>{
                 ],
               ),
             ),
+            SizedBox(height: 15),
             Text.rich(
               TextSpan(
                 children: [
                   TextSpan(
                     text: 'Направление: ',
                     style: TextStyle(
-                      fontSize: 20,
+                      fontSize: 23,
                       fontWeight: FontWeight.bold
                     ),
                   ),

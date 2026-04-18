@@ -35,7 +35,6 @@ class _FIO extends State<FIO>{
           padding: EdgeInsets.all(20),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text.rich(
                 TextSpan(
@@ -43,7 +42,7 @@ class _FIO extends State<FIO>{
                     TextSpan(
                       text: 'Имя: ',
                       style: TextStyle(
-                        fontSize: 20,
+                        fontSize: 23,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -57,13 +56,14 @@ class _FIO extends State<FIO>{
                   ],
                 ),
               ),
+              SizedBox(height: 15),
               Text.rich(
                 TextSpan(
                   children: [
                     TextSpan(
                       text: 'Фамилия: ',
                       style: TextStyle(
-                        fontSize: 20,
+                        fontSize: 23,
                         fontWeight: FontWeight.bold
                       ),
                     ),

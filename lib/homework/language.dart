@@ -33,7 +33,6 @@ class _Language extends State<Language>{
         padding: EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
-          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text.rich(
               TextSpan(
@@ -41,7 +40,7 @@ class _Language extends State<Language>{
                   TextSpan(
                     text: 'Любимый язык программирования: ',
                     style: TextStyle(
-                      fontSize: 20,
+                      fontSize: 23,
                       fontWeight: FontWeight.bold
                     ),
                   ),
@@ -55,13 +54,14 @@ class _Language extends State<Language>{
                 ],
               ),
             ),
+            SizedBox(height: 15),
             Text.rich(
               TextSpan(
                 children: [
                   TextSpan(
                     text: 'Другие изученные языки: ',
                     style: TextStyle(
-                      fontSize: 20,
+                      fontSize: 23,
                       fontWeight: FontWeight.bold
                     ),
                   ),
