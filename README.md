@@ -1,17 +1,25 @@
-# slot_machine_lab6
+# Лабораторная работа №6. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+## Автор
 
-## Getting Started
+**ФИО:** Морозова О. С.
 
-This project is a starting point for a Flutter application.
+**Группа:** ИСП-231
 
-A few resources to get you started if this is your first Flutter project:
+**Дата сдачи:** 18.04.2026
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Что изучили
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Разницу между `StatelessWidget` и `StatefulWidget`
+* Научиться управлять состоянием приложения через `setState()`
+* Подключать локальные изображения и обрабатывать нажатия кнопок — на примере слот-машины
+
+## Скриншот финального приложения из задания 1
+
+![task1](img/task1.png)
+
+## Инструкция по запуску
+
+1. Скачать репозиторий с [GitHub](https://github.com/MorOlesya/Flutter_Lab6.git)
+2. Установить зависимости: `flutter pub get`
+3. Запустить через браузер: `flutter run -d <браузер>` или `flutter run`
